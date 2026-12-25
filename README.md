@@ -41,7 +41,7 @@ Free and open source (AFL-3.0).
 - **Native PrestaShop 9 translation system** in 10 languages: English, French, Spanish, Italian, Polish, German, Czech, Dutch, Portuguese, Russian.
 
 ## Requirements
-- PrestaShop 9.0+
+- PrestaShop 9.0+ (tested on 9.2.2)
 - PHP 8.1+ with GD and cURL
 
 ## Installation
